@@ -1,0 +1,8 @@
+streamlit>=1.40.0
+fogcutter
+openai>=1.0.0
+google-genai>=1.0.0
+python-dotenv>=1.0.0
+pandas>=2.0.0
+plotly>=5.0.0
+asyncio
